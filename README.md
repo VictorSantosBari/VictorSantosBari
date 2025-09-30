@@ -6,7 +6,9 @@
 [![X](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/victorbari_?t=f6JitaHTYY04VegcR0r11g&s=09)
 [![Wattpad](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.wattpad.com/story/396513752?utm_source=android&utm_medium=whatsapp&utm_content=share_writing&wp_page=create&wp_uname=VictorBari)
 
+<!--
 ![Victor GitHub stats](https://github-readme-stats.vercel.app/api?username=VictorSantosBari&show_icons=true&theme=onedark)
+-->
 
 ## Tecnologias que eu uso no meu dia.⚡
 
